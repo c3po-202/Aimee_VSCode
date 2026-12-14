@@ -10,10 +10,11 @@
     "/kontakt": "view-start",
     "/b2b": "view-b2b",
     "/b2b/anfrage": "view-b2b",
+    "/b2b/kliniken": "view-b2b",
     "/impressum": "view-impressum",
     "/datenschutz": "view-datenschutz"
   };
-  var SCROLL_TARGETS = { "/kontakt": "kontakt", "/b2b/anfrage": "b2b-anfrage" };
+  var SCROLL_TARGETS = { "/kontakt": "kontakt", "/b2b/anfrage": "b2b-anfrage", "/b2b/kliniken": "b2b-kliniken" };
 
   var views = document.querySelectorAll(".view");
   var navLinks = document.querySelectorAll("[data-route]");
@@ -49,7 +50,7 @@
 
     navLinks.forEach(function (a) {
       if (a.getAttribute("data-route") === route ||
-          (route === "/b2b/anfrage" && a.getAttribute("data-route") === "/b2b")) {
+          ((route === "/b2b/anfrage" || route === "/b2b/kliniken") && a.getAttribute("data-route") === "/b2b")) {
         a.setAttribute("aria-current", "page");
       } else {
         a.removeAttribute("aria-current");
