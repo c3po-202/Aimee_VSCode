@@ -18,6 +18,11 @@ Rahmenbedingungen aus [Notizen.md](Notizen.md), die Entscheidungen beeinflussen:
 - **Budget/Termin:** 6.000 €, Abschluss Ende Q1, gilt nur für die erste Ausbaustufe, also Umfang klein halten.
 - **Abnahme:** Merle entscheidet, in Abstimmung mit ihrem Vater. Abnahmekriterien sind noch nicht definiert.
 
+## Verbindliche Vorgaben
+
+- Halte dich an [Radwerk_Mitte/PRD.md](Radwerk_Mitte/PRD.md), [Radwerk_Mitte/tech-spec.md](Radwerk_Mitte/tech-spec.md) und [Radwerk_Mitte/design.md](Radwerk_Mitte/design.md).
+- Reines HTML, CSS und JavaScript, eine `index.html`, kein Build-Schritt.
+
 ## Offene Punkte (nicht eigenmächtig annehmen)
 
 Systemanbindungen (Bestellung, CRM), konkrete Inhalte der B2B-Unterseite, Pflege der Seite nach Launch, technische Abnahmekriterien und Umgang mit B2B-Preisangaben sind ungeklärt. Bei Bedarf nachfragen, statt Annahmen in Code oder Texte einzubauen.

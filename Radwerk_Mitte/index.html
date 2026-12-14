@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radwerk – das nette Radwerk</title>
+  <meta name="description" content="Radwerk, das nette Radwerk: Ihr Fahrradladen vor Ort – für Ihr Freizeit-Rad und für Ihr Rad zur Arbeit (Dienstradleasing).">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="#/" aria-label="Radwerk, zur Startseite">Radwerk</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menü</button>
+      <nav class="site-nav" id="site-nav" aria-label="Hauptmenü">
+        <ul class="site-nav__list">
+          <li><a href="#/" data-route="/">Start</a></li>
+          <li><a href="#/b2b" data-route="/b2b">Rad zur Arbeit</a></li>
+          <!-- TODO: Shop-URL des externen B2C-Shops eintragen -->
+          <li><a href="#" data-shop rel="noopener" target="_blank">Shop <span aria-hidden="true">↗</span><span class="visually-hidden">(externe Seite)</span></a></li>
+          <li><a href="#/kontakt" data-route="/kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ===== Startseite ===== -->
+    <section class="view" id="view-start" data-title="Radwerk – das nette Radwerk" aria-labelledby="start-title">
+      <div class="hero">
+        <div class="container">
+          <h1 id="start-title" tabindex="-1">Das nette Radwerk</h1>
+          <p class="hero__lead">Persönlich, lokal und mit Freude am Rad. Ob für die Freizeit oder für den Weg zur Arbeit: Wir sind für Sie da.</p>
+
+          <div class="entry-grid">
+            <a class="entry entry--private" href="#shop" data-shop rel="noopener" target="_blank">
+              <span class="entry__title">Ihr Freizeit-Rad</span>
+              <span class="entry__text">Räder, Zubehör und Service für Ihren Alltag und Ihre Touren. Stöbern Sie in unserem Shop.</span>
+              <span class="btn">Zum Shop <span aria-hidden="true">↗</span><span class="visually-hidden">(externe Seite)</span></span>
+            </a>
+            <a class="entry entry--work" href="#/b2b">
+              <span class="entry__title">Ihr Rad zur Arbeit</span>
+              <span class="entry__text">Dienstradleasing für Unternehmen, Kliniken und Kommunen – mit Wartung und persönlicher Betreuung.</span>
+              <span class="btn">Mehr für Unternehmen</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <h2>Was uns ausmacht</h2>
+          <div class="card-grid">
+            <article class="card">
+              <h3>Persönlich</h3>
+              <p>Bei uns sprechen Sie mit Menschen, die Ihr Rad kennen. Wir nehmen uns Zeit für Ihre Fragen.</p>
+            </article>
+            <article class="card">
+              <h3>Lokal</h3>
+              <p>Wir sind vor Ort, kennen die Region und bleiben auch nach dem Kauf Ihr Ansprechpartner.</p>
+            </article>
+            <article class="card">
+              <h3>Werkstatt und Service</h3>
+              <p>Wartung und Reparatur aus einer Hand, damit Ihr Rad zuverlässig bleibt.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="section section--alt">
+        <div class="container">
+          <h2>Die Menschen hinter Radwerk</h2>
+          <!-- TODO: Team mit Foto, Vorname, Rolle und einem persönlichen Satz ergänzen (Kerninhalt laut Design) -->
+          <p class="todo">[Bitte ergänzen: Teamvorstellung mit Fotos]</p>
+        </div>
+      </div>
+
+      <div class="section" id="kontakt">
+        <div class="container">
+          <h2>Kontakt und Öffnungszeiten</h2>
+          <div class="card-grid card-grid--two">
+            <article class="card">
+              <h3>So erreichen Sie uns</h3>
+              <!-- TODO: Adresse, Telefon, E-Mail eintragen -->
+              <p class="todo">[Bitte ergänzen: Adresse, Telefon, E-Mail]</p>
+            </article>
+            <article class="card">
+              <h3>Öffnungszeiten</h3>
+              <!-- TODO: Öffnungszeiten eintragen -->
+              <p class="todo">[Bitte ergänzen: Öffnungszeiten]</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== B2B-Ansicht ===== -->
+    <section class="view" id="view-b2b" data-title="Ihr Rad zur Arbeit – Dienstradleasing | Radwerk" aria-labelledby="b2b-title">
+      <div class="hero hero--small">
+        <div class="container">
+          <h1 id="b2b-title" tabindex="-1">Ihr Rad zur Arbeit</h1>
+          <p class="hero__lead">Dienstradleasing für Unternehmen, Kliniken und Kommunen – mit einem Partner aus Ihrer Region, der Sie persönlich betreut.</p>
+          <a class="btn" href="#/b2b/anfrage">Anfrage stellen</a>
+        </div>
+      </div>
+
+      <!-- Jeder Block ist eigenständig; spätere Stufen ergänzen weitere b2b-block-Sections -->
+      <section class="section b2b-block" id="b2b-leasing" aria-labelledby="b2b-leasing-title">
+        <div class="container">
+          <h2 id="b2b-leasing-title">Dienstradleasing</h2>
+          <p>Ihre Beschäftigten fahren ein hochwertiges Rad, Ihr Unternehmen fördert Gesundheit und Mobilität. Wir begleiten Sie von der ersten Beratung bis zur Übergabe der Räder.</p>
+          <ul class="list">
+            <li>Persönliche Beratung für Ihr Unternehmen, Ihre Klinik oder Ihre Kommune</li>
+            <li>Auswahl passender Räder für unterschiedliche Bedürfnisse</li>
+            <li>Ansprechpartner vor Ort, auch nach der Übergabe</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--alt b2b-block" id="b2b-kosten" aria-labelledby="b2b-kosten-title">
+        <div class="container">
+          <h2 id="b2b-kosten-title">Kosten</h2>
+          <p>Jedes Unternehmen hat eigene Anforderungen. Deshalb gibt es bei uns keine Pauschalangebote, sondern ein Angebot, das zu Ihrer Größe, Ihren Rädern und Ihrem Bedarf passt.</p>
+          <p>Welche Bestandteile die Kosten ausmachen und wie der Ablauf aussieht, erklären wir Ihnen im Gespräch. Konditionen erhalten Sie auf Anfrage.</p>
+        </div>
+      </section>
+
+      <section class="section b2b-block" id="b2b-wartung" aria-labelledby="b2b-wartung-title">
+        <div class="container">
+          <h2 id="b2b-wartung-title">Wartung und Jobleasing</h2>
+          <p>Unsere Werkstatt hält die Räder Ihrer Beschäftigten in Schuss. Wie Wartung und Jobleasing bei Ihnen zusammenspielen können, besprechen wir gemeinsam.</p>
+        </div>
+      </section>
+
+      <section class="section section--alt b2b-block" id="b2b-anfrage" aria-labelledby="b2b-anfrage-title">
+        <div class="container container--narrow">
+          <h2 id="b2b-anfrage-title">Anfrage</h2>
+          <p>Schreiben Sie uns kurz, worum es geht. Wir melden uns persönlich bei Ihnen.</p>
+          <form class="form" id="b2b-form" novalidate>
+            <div class="form__row">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+              <p class="form__error" id="e-name" hidden></p>
+            </div>
+            <div class="form__row">
+              <label for="f-org">Organisation</label>
+              <input id="f-org" name="org" type="text" autocomplete="organization" required>
+              <p class="form__error" id="e-org" hidden></p>
+            </div>
+            <div class="form__row">
+              <label for="f-mail">E-Mail</label>
+              <input id="f-mail" name="mail" type="email" autocomplete="email" required>
+              <p class="form__error" id="e-mail" hidden></p>
+            </div>
+            <div class="form__row">
+              <label for="f-tel">Telefon (optional)</label>
+              <input id="f-tel" name="tel" type="tel" autocomplete="tel">
+            </div>
+            <div class="form__row">
+              <label for="f-msg">Nachricht</label>
+              <textarea id="f-msg" name="msg" rows="5" required></textarea>
+              <p class="form__error" id="e-msg" hidden></p>
+            </div>
+            <div class="form__row form__row--check">
+              <input id="f-consent" name="consent" type="checkbox" required>
+              <label for="f-consent">Ich habe die <a href="#/datenschutz">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Bearbeitung der Anfrage einverstanden.</label>
+              <p class="form__error" id="e-consent" hidden></p>
+            </div>
+            <button class="btn" type="submit">Anfrage senden</button>
+            <p class="form__note" id="form-note" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </section>
+
+    <!-- ===== Impressum ===== -->
+    <section class="view" id="view-impressum" data-title="Impressum | Radwerk" aria-labelledby="impressum-title">
+      <div class="section">
+        <div class="container container--narrow">
+          <h1 id="impressum-title" tabindex="-1">Impressum</h1>
+          <!-- TODO: Pflichtangaben nach § 5 DDG einsetzen -->
+          <p class="todo">[Bitte ergänzen: Impressum]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Datenschutz ===== -->
+    <section class="view" id="view-datenschutz" data-title="Datenschutz | Radwerk" aria-labelledby="datenschutz-title">
+      <div class="section">
+        <div class="container container--narrow">
+          <h1 id="datenschutz-title" tabindex="-1">Datenschutz</h1>
+          <!-- TODO: Datenschutzerklärung einsetzen -->
+          <p class="todo">[Bitte ergänzen: Datenschutzerklärung]</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; Radwerk</p>
+      <ul class="site-footer__list">
+        <li><a href="#/kontakt">Kontakt</a></li>
+        <li><a href="#/impressum">Impressum</a></li>
+        <li><a href="#/datenschutz">Datenschutz</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
