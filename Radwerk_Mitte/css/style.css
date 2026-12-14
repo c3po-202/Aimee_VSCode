@@ -100,6 +100,8 @@ main:focus, h1:focus { outline: none; }
 .hero { padding: var(--space-5) 0; }
 .hero--small { padding: var(--space-4) 0; }
 .hero__lead { font-size: 1.125rem; color: var(--color-text-muted); }
+.hero__sub { margin-top: var(--space-2); color: var(--color-text-muted); }
+.b2b-block .btn { margin-top: var(--space-2); }
 
 .entry-grid { display: grid; gap: var(--space-3); margin-top: var(--space-4); grid-template-columns: 1fr; }
 .entry {
